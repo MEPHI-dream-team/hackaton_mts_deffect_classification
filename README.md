@@ -1,0 +1,1 @@
+# hackaton_mts_deffect_classification
