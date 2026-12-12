@@ -1,0 +1,38 @@
+[
+  {
+    "name": "surface_corrosion",
+    "color": "#be5968",
+    "type": "rectangle",
+    "attributes": []
+  },
+  {
+    "name": "crack",
+    "color": "#3498db",
+    "type": "rectangle",
+    "attributes": []
+  },
+  {
+    "name": "material_loss",
+    "color": "#2dc359",
+    "type": "rectangle",
+    "attributes": []
+  },
+  {
+    "name": "scratch",
+    "color": "#9b59b6",
+    "type": "rectangle",
+    "attributes": []
+  },
+  {
+    "name": "foreign_object",
+    "color": "#e9a23b",
+    "type": "rectangle",
+    "attributes": []
+  },
+  {
+    "name": "coating_peeling",
+    "color": "#1abc9c",
+    "type": "rectangle",
+    "attributes": []
+  }
+]
