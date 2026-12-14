@@ -1,0 +1,16 @@
+{
+  "candidate_pseudo_val": "v3_reference",
+  "scores": {
+    "v4_finetune": 0.05809055515961469,
+    "v5_oversample": 0.09456049261580128,
+    "v6_960": 0.09656070384671245,
+    "v3_reference": 0.12571051578533168
+  },
+  "warning": "Exploratory; no independent manual validation",
+  "imgsz": {
+    "v3_reference": 640,
+    "v4_finetune": 640,
+    "v5_oversample": 640,
+    "v6_960": 960
+  }
+}
