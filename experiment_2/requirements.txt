@@ -1,0 +1,4 @@
+pyyaml
+numpy
+cv2
+albumentations
