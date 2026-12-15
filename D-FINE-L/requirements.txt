@@ -1,0 +1,25 @@
+# PyTorch и torchvision с CUDA устанавливаются отдельно для выбранной версии CUDA.
+# Не переустанавливайте рабочую CUDA-сборку.
+numpy
+pandas
+matplotlib
+opencv-python-headless
+albumentations>=2,<3
+PyYAML
+Pillow
+tqdm
+gdown
+scipy
+pycocotools
+faster-coco-eval
+tensorboard
+calflops
+transformers>=5.2,<6
+accelerate
+bitsandbytes>=0.46
+safetensors
+huggingface-hub
+jinja2
+ipykernel
+
+ipython
