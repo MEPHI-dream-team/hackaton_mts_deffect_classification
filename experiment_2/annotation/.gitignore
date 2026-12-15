@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/
+outputs/
+raw_cache/
+export_filtered/
+high_confidence_*/
+*.zip
+*.pt
+*.pth
+*.safetensors
+.env
+.DS_Store
+Thumbs.db
